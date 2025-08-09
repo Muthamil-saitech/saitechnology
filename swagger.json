@@ -1,0 +1,108 @@
+﻿{
+    "swagger": "2.0",
+    "info": {
+        "title": "Saitechnologies API Docs",
+        "version": "1.0.0",
+        "description": "This is the API's List for Sai Technologies"
+    },
+    "host": "localhost",
+    "basePath": "/saitechnologies",
+    "schemes": [
+        "http"
+    ],
+    "tags": [ 
+        {
+            "name": "Home",
+            "description": "Home Page Data"
+        },       
+        {
+            "name": "Blogs",
+            "description": "Blogs Page Data"
+        }
+    ],
+    "paths": {    
+        "/api/home": {
+            "get": {
+                "tags": [
+                    "Home"
+                ],
+                "summary": "This API is used to display home page data.",
+                "requestBody": {
+                    "content": {}
+                },
+                "parameters": [					
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful response",
+                        "content": {
+                            "application/json": {}
+                        }
+                    }
+                }
+            }
+        },     
+        "/api/blogs": {
+            "get": {
+                "tags": [
+                    "Blogs"
+                ],
+                "summary": "This API is used to display blogs page data.",
+                "requestBody": {
+                    "content": {}
+                },
+                "parameters": [					
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful response",
+                        "content": {
+                            "application/json": {}
+                        }
+                    }
+                }
+            }
+        },
+        "/api/blogs/detail": {
+            "get": {
+                "tags": [
+                    "Blog Detail"
+                ],
+                "summary": "This API is used to display the blog detail page data.",
+                "requestBody": {
+                    "content": {}
+                },
+                "parameters": [
+					{
+                        "name": "slug",
+                        "in": "query",
+                        "required": true,
+						"type": "string",
+						"example": "top-it-trends-for-2025what-to-expect",
+						"description": "Enter Blog Slug"
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful response",
+                        "content": {
+                            "application/json": {}
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "securityDefinitions": {
+        "jwt_token": {
+            "type": "apiKey",
+            "name": "api_key",
+            "in": "query"
+        }
+    },
+    "security": [
+        {
+            "jwt_token": []
+        }
+    ]
+}

@@ -1,0 +1,583 @@
+:root {
+    --primary-color: #ff3951;
+    --secondary-color: #262626;
+    --bg-primary-color: #ff3951;
+    --bg-secondary-color: #262626;
+    --font-size-normal: 1rem;
+    --font-default-color: #222;
+    --bs-border-width: 1px;
+    --bs-border-style: solid;
+    --bs-border-color: rgba(17, 24, 39, 0.12);
+}
+
+body,
+p {
+    font-size: var(--font-size-normal);
+    color: var(--font-default-color);
+    font-family: "Poppins", sans-serif
+}
+
+.main-menu li a.nav-link {
+    font-size: var(--font-size-normal);
+}
+
+img.logo {
+    width: auto;
+    height: 55px;
+}
+
+img.footer-logo {
+    width: auto;
+    height: 70px;
+}
+
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+.main-menu li a.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.width-full-3 .dropdown-grid-item {
+    width: 400px;
+}
+
+a:hover,
+.btn-link:hover,
+.dropdown-grid-item a:hover .drop-title,
+.dropdown-grid-item a:hover span {
+    color: var(--primary-color) !important;
+}
+
+.loading-bar::before {
+    background-color: var(--bg-primary-color);
+}
+
+.width-full-3 {
+    max-width: 400px;
+}
+
+.bg-dark {
+    background-color: var(--bg-secondary-color) !important;
+}
+
+.footer-social-list li a:hover {
+    border-color: var(--primary-color);
+    color: #fff !important;
+    background-color: var(--bg-primary-color);
+}
+
+.banner-slider .row>*,
+.service-wrapper .row>* {
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.banner-slider .display-5 {
+    font-size: 2.8rem;
+}
+
+.two-bg-dark-light {
+    background-image: linear-gradient(90deg, var(--bg-secondary-color) 40%, #f5f5f5 0);
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+    .two-bg-dark-light {
+        background: #f5f5f5;
+    }
+}
+
+.ca-digital-service-card__icon {
+    fill: var(--bg-secondary-color);
+}
+
+.read-more-link {
+    color: var(--secondary-color);
+}
+
+.ca-subheading::after {
+    background-color: var(--bg-primary-color);
+}
+
+.navbar-light .main-menu li a.nav-link {
+    color: var(--secondary-color);
+}
+
+.ca-digital-service {
+    background-image: url(../img/home/service-bg.png);
+}
+
+.single-logo {
+    text-align: center;
+}
+
+.page-header {
+    position: relative;
+    padding: 80px 0px;
+    background-color: var(--bg-secondary-color);
+}
+
+.ptb-40 {
+    padding: 40px 0px;
+}
+
+@media (max-width: 768px) {
+    .ptb-40 {
+        padding: 0px 30px;
+    }
+
+    .width-full-3 .dropdown-grid-item,
+    .width-full-3 {
+        max-width: 400px !important;
+    }
+
+}
+
+.why-choose-us {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.mk-sf-item {
+    height: 100%;
+    padding: 30px;
+}
+
+.our-services {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+span.mk-subtitle {
+    color: var(--primary-color);
+}
+
+.text-main {
+    color: var(--primary-color) !important;
+}
+
+a,
+.btn-link {
+    color: var(--secondary-color);
+}
+
+.register-form input.form-control:focus,
+.form-control:focus {
+    border-color: var(--primary-color);
+}
+
+.article-title:hover {
+    color: var(--primary-color);
+}
+
+.img-overlay-list li i {
+    width: 25px;
+    height: 25px;
+    line-height: 25px;
+}
+
+.img-overlay-list li h6 {
+    font-size: 15px;
+}
+
+.tab-button .nav-pills .nav-link.active,
+.tab-button .nav-pills .show>.nav-link {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.client-logo-box {
+    border-radius: 20px 0 30px 0;
+    -webkit-box-shadow: 0 3px 3px 2px rgba(0, 0, 0, .1);
+    box-shadow: 0 3px 3px 2px rgba(0, 0, 0, .1);
+    padding: 15px 30px 15px 30px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.hd-accordion .accordion-header a {
+    color: var(--primary-color);
+}
+
+.hd-accordion .accordion-header a::after {
+    color: var(--primary-color);
+}
+
+.ins-service-card h5:hover,
+.ins-service-card .h5:hover {
+    color: var(--primary-color);
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--secondary-color);
+    background-color: #f5f5f5;
+}
+
+.crm-support-box {
+    background-color: var(--bg-secondary-color);
+}
+
+.crm-counter-box h3,
+.crm-counter-box .h3 {
+    color: var(--secondary-color);
+}
+
+.feature-tab-list-2 li a {
+    padding: 10px 40px 10px 35px;
+    font-size: 16px;
+}
+
+.feature-tab-list-2 li i {
+    margin-right: 5px;
+}
+
+.feature-tab-list-2 li a.active,
+.feature-tab-list-2 li a:hover {
+    color: #fff !important;
+    background-color: var(--bg-primary-color);
+    border-color: var(--bg-primary-color);
+}
+
+@media (min-width: 767px) {
+    .cta-left-info {
+        width: 100% !important;
+    }
+}
+
+.service-carousel .item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.service-carousel .owl-stage {
+    display: flex;
+}
+
+.service-carousel .owl-item {
+    display: flex;
+    flex: 1 0 auto;
+}
+
+.service-carousel .service-card {
+    flex: 1 0 auto;
+}
+
+.service-card {
+    border: 0px;
+    border-radius: 1rem;
+    padding: 15px 15px 65px 15px;
+}
+
+.service-card h5,
+.service-card p {
+    position: relative;
+    z-index: 2;
+}
+
+.service-img {
+    width: 30%;
+}
+
+.service-carousel .odd .service-card {
+    background-color: #fbddd2;
+}
+
+.service-carousel .even .service-card {
+    background-color: #ccdafb;
+}
+
+.faq-accordian {
+    max-height: 500px;
+    overflow-y: scroll;
+}
+
+/* For WebKit browsers (Chrome, Safari) */
+.faq-accordian::-webkit-scrollbar {
+    width: 2px;
+    /* Set the width of the scrollbar */
+}
+
+.faq-accordian::-webkit-scrollbar-thumb {
+    background-color: var(--bg-primary-color);
+    /* Set the color of the scrollbar thumb */
+}
+
+.faq-accordian::-webkit-scrollbar-track {
+    background-color: #ddd;
+    /* Set the color of the scrollbar track */
+}
+
+.mk-accordion .accordion-item {
+    border-right: 0px !important;
+}
+
+.mk-accordion .accordion-item.active {
+    box-shadow: none !important;
+}
+
+.single-speaker {
+    background-color: #fafafa !important;
+}
+
+/* .vision-mission-section {
+    background-image: linear-gradient(90deg, #ccecfb 50%, #cacaca 0);
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.vision-mission-section img {
+    width: 150px;
+    height: auto;
+} */
+
+.vision-card {
+    padding: 1rem;
+    border: 0px;
+    border-radius: 1rem;
+    background-color: #ccecfb;
+}
+
+.mission-card {
+    padding: 1rem;
+    border: 0px;
+    border-radius: 1rem;
+    background-color: #cacaca;
+}
+
+.vision-card img,
+.mission-card img {
+    width: 150px;
+    height: auto;
+}
+
+/* @media (max-width: 768px) {
+    .vision-mission-section {
+        background-image: linear-gradient(0deg, #ccecfb 50%, #cacaca 0);
+    }
+} */
+.about-box {
+    display: flex;
+    align-items: center;
+    background-color: #f6f6f6;
+    padding: 1.25rem;
+    height: 100%;
+    min-height: 80px;
+}
+
+.about-box:hover {
+    box-shadow: 0 20px 20px 0 rgba(2, 19, 79, .1) !important;
+    background-color: #fff;
+}
+
+.about-box i {
+    text-align: center;
+    margin-right: 12px;
+    width: 25px;
+    height: 25px;
+    line-height: 25px;
+}
+
+.faq-accordion .accordion-item .accordion-button:not(.collapsed) {
+    color: #262626 !important;
+}
+
+.faq-accordion .accordion-item button.accordion-button:hover {
+    color: #ff3951 !important;
+}
+
+.faq-accordion .accordion-item .accordion-button:not(.collapsed){
+    color: #262626 !important;
+}
+.faq-accordion .accordion-item button.accordion-button:hover{
+    color: #ff3951 !important;
+}
+.related-portfolio .owl-dots{
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    margin-top: 15px;
+}
+.related-portfolio .owl-dots button.active span {
+    background: #ff3951 !important;
+}
+.related-portfolio .owl-dots button span {
+    width: 18px;
+    height: 10px;
+    margin: 5px 4px;
+    background: #d9d9d9;
+    display: block;
+    -webkit-backface-visibility: visible;
+    transition: opacity .2s ease;
+    border-radius: 30px;
+}
+.mob-related-portfolio .owl-dots{
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    margin-top: 15px;
+}
+.mob-related-portfolio .owl-dots button.active span {
+    background: #ff3951 !important;
+}
+.mob-related-portfolio .owl-dots button span {
+    width: 18px;
+    height: 10px;
+    margin: 5px 4px;
+    background: #d9d9d9;
+    display: block;
+    -webkit-backface-visibility: visible;
+    transition: opacity .2s ease;
+    border-radius: 30px;
+}
+
+
+/*---------------------------- erp chennai --------------------------*/
+/* .why-our-erp h5 span.number{
+    border: 1px solid #ff3951;
+    background-color: var(--bg-primary-color);
+    color:white;
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+
+    margin: 0 5px 20px 0;
+} */
+
+.why-are-we{
+    background-image: url("../img/banner/bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.why-erp-single-box span.number{
+    border: 1px solid #ff3951;
+    background-color: var(--bg-primary-color);
+    color:white;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+
+    margin: 0 5px 20px 0;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.why-our-erp .why-erp-single-box{
+        background-color: #f6f6f6;
+        padding: 1.25rem;
+        height: 100%;
+        min-height: 80px;
+    }
+
+    .why-our-erp .why-erp-single-box:hover {
+        box-shadow: 0 20px 20px 0 rgba(2, 19, 79, .1) !important;
+        background-color: #fff;
+    }
+
+    /* .why-our-erp .why-erp-single-box i {
+        text-align: center;
+        margin-right: 12px;
+        width: 25px;
+        height: 25px;
+        line-height: 25px;
+    } */
+
+    .service-form-one .input-group {
+        position: relative;
+    }
+
+    .service-form-one .input-group i {
+        margin-left: 10px !important;
+        margin-top: 18px;
+        color: #ff3951;
+        position: absolute;
+        z-index: 7;
+    }
+
+    .register-form input.form-control {
+        border-color: rgba(0, 0, 0, .08);
+    }
+
+    .service-form-one .form-control {
+        border: 0px;
+        border-radius: 0px;
+        min-height: 55px;
+        background-color: #f2f2f2;
+        padding-left: 40px;
+        border-bottom: 1px solid rgba(0, 0, 0, .1);
+    }
+
+    .ca-digital-service-card.business-service-card{
+        height: 100%    ;
+    }
+
+    .card-bg-hover:hover::after{
+        background-image: url('../img/why-choose-us/2.png');
+    }
+
+    .single-service {
+        position: relative;
+        z-index: 2;
+        color: white;
+        transition: all 0.6s;
+    }
+
+    
+    .single-service:hover h4{
+        color: white
+    }
+    
+    .single-service:hover p{
+        color: white;
+    }
+    
+    .single-service:hover::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        z-index: -1;
+    }   
+    
+    .single-service:hover .service-icon img{
+        filter: brightness(0) invert(1);
+    }
+    .single-service:hover{
+        -webkit-box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, .1);
+        box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, .1);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+    @media (max-width: 992px){
+
+        .single-service {
+            margin-top: 0px !important;
+        }
+
+        .services-icon .single-service {
+            border-bottom: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important;
+        }
+
+        .services-icon .border-end {
+            border-right: 0px !important;
+        }
+    }
+
+    @media (min-width: 768px) and (max-width: 992px){
+        .services-icon .single-service.odd {
+            border-right: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color) !important;
+        }
+
+    }
